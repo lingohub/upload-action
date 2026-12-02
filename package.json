@@ -43,5 +43,8 @@
     "@jest/globals": "^30.5.2",
     "@vercel/ncc": "^0.45.0",
     "jest": "^30.5.2"
+  },
+  "overrides": {
+    "glob": "^14.0.6"
   }
 }
